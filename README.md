@@ -11,6 +11,5 @@ Le Confectionary showcases the art of confectionery, combining creativity, quali
 Our Mission
 
 To create memorable experiences through beautifully crafted and delicious confectionery products.
-Built With
 
-Flutter and Dart
+Built With Flutter and Dart
