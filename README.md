@@ -1,6 +1,6 @@
  Le Confectionary
 
-Welcome to Le Confectionary where sweetness meets creativity.
+Hi, welcome to Le Confectionary where sweetness meets creativity.
 
 Le Confectionary is a confectionery project dedicated to creating delightful treats and making every occasion a little sweeter. Our goal is to bring joy through delicious creations, beautiful presentation, and quality service.
 
